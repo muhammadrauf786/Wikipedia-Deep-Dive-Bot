@@ -1,0 +1,4 @@
+wikipedia-api
+networkx
+openai
+python-dotenv
